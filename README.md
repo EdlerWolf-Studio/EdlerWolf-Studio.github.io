@@ -1,2 +1,2 @@
-# edlerwold-studio.github.io
+# edlerwolf-studio.github.io
 Official website of EdlerWolf Studio
